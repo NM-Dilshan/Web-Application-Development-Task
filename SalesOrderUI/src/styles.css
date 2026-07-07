@@ -1,0 +1,263 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background:
+    radial-gradient(circle at top left, rgba(59, 130, 246, 0.12), transparent 35%),
+    linear-gradient(180deg, #f8fbff 0%, #eef4fb 100%);
+  color: #0f172a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.ui-shell {
+  padding: 0;
+}
+
+.ui-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 12px;
+  border-bottom: 1px solid #e2e8f0;
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(8px);
+}
+
+.ui-topbar {
+  border-bottom: 1px solid #e2e8f0;
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(8px);
+}
+
+.ui-panel {
+  border: 1px solid #e2e8f0;
+  background: #fff;
+  border-radius: 24px;
+  box-shadow: 0 12px 40px rgba(15, 23, 42, 0.08);
+}
+
+.ui-panel + .ui-panel {
+  margin-top: 14px;
+}
+
+.ui-section {
+  padding: 14px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.ui-section:last-child {
+  border-bottom: 0;
+}
+
+.ui-title {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.ui-subtitle {
+  margin: 2px 0 0;
+  font-size: 13px;
+}
+
+.ui-form-grid {
+  display: grid;
+  gap: 10px 12px;
+}
+
+.ui-form-grid.two-col {
+  grid-template-columns: 120px 1fr;
+  align-items: center;
+}
+
+.ui-form-grid.split {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+}
+
+.ui-form-grid.three-col {
+  grid-template-columns: 120px 1fr 120px 1fr;
+  align-items: center;
+}
+
+.ui-form-grid.order-entry {
+  grid-template-columns: 96px 1fr 96px 1fr;
+  align-items: center;
+}
+
+.ui-form-grid.compact {
+  gap: 6px 10px;
+}
+
+.ui-form-label {
+  font-size: 14px;
+  padding-top: 2px;
+}
+
+.ui-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  padding-top: 12px;
+}
+
+.ui-table-card {
+  border: 1px solid #e2e8f0;
+  background: #fff;
+  overflow: hidden;
+  border-radius: 24px;
+  box-shadow: 0 12px 40px rgba(15, 23, 42, 0.08);
+}
+
+.ui-table-wrap {
+  overflow-x: auto;
+}
+
+.ui-table-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 12px;
+  border-top: 1px solid #e2e8f0;
+  background: #fff;
+  border-radius: 0 0 24px 24px;
+}
+
+.ui-table-summary {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 10px 18px;
+  align-items: center;
+  max-width: 420px;
+  margin-left: auto;
+}
+
+.ui-table-summary .value {
+  min-width: 180px;
+  text-align: right;
+}
+
+.ui-note-box {
+  min-height: 124px;
+}
+
+.ui-inline-stack {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ui-mini-title {
+  font-size: 13px;
+  margin: 0 0 8px;
+  font-weight: 700;
+}
+
+.ui-search-strip {
+  display: grid;
+  gap: 8px;
+  grid-template-columns: 1.2fr 1.2fr 0.8fr 0.8fr;
+}
+
+.ui-table-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 12px 12px;
+}
+
+.ui-total-box {
+  display: grid;
+  grid-template-columns: 120px 180px;
+  gap: 6px 12px;
+  justify-content: end;
+  align-items: center;
+}
+
+.ui-total-box .label {
+  text-align: right;
+}
+
+.ui-total-box .value {
+  text-align: right;
+}
+
+.classic-titlebar {
+  background: transparent;
+  border-bottom: 0;
+}
+
+.classic-toolbar {
+  border-bottom: 0;
+  background: transparent;
+}
+
+.classic-button {
+  border: 1px solid #cbd5e1;
+  background: linear-gradient(#ffffff, #e2e8f0);
+  box-shadow: 0 1px 0 #fff inset;
+  border-radius: 12px;
+}
+
+.classic-input,
+.classic-select,
+.classic-textarea {
+  border: 1px solid #cbd5e1;
+  background: #fff;
+  padding: 10px 12px;
+  font-family: inherit;
+  font-size: 14px;
+  border-radius: 12px;
+}
+
+.classic-table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 14px;
+}
+
+.classic-table th,
+.classic-table td {
+  border: 1px solid #e2e8f0;
+  padding: 10px 12px;
+}
+
+.classic-table th {
+  background: #f1f5f9;
+  text-align: left;
+  font-weight: 600;
+}
+
+.print-only {
+  display: none;
+}
+
+@media print {
+  body {
+    background: white;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block;
+  }
+}
